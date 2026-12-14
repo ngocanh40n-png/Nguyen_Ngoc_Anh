@@ -1,0 +1,356 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio | Nguyễn Ngọc Anh</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #fff7fb;
+  color: #604b58;
+  line-height: 1.7;
+}
+
+header {
+  background: linear-gradient(135deg, #ffc6dc, #ffe4ef);
+  text-align: center;
+  padding: 65px 20px;
+}
+
+header h1 {
+  color: #bd5686;
+  font-size: 38px;
+}
+
+header p {
+  margin-top: 10px;
+  font-size: 17px;
+}
+
+nav {
+  background: #fff;
+  padding: 15px;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 3px 10px #f4dce7;
+}
+
+nav a {
+  color: #bd5686;
+  text-decoration: none;
+  margin: 0 12px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #e78bb2;
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 25px 20px;
+}
+
+section {
+  background: white;
+  margin: 25px 0;
+  padding: 30px;
+  border-radius: 22px;
+  box-shadow: 0 5px 18px #f5dce8;
+}
+
+h2 {
+  color: #cf6998;
+  margin-bottom: 18px;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.profile img {
+  width: 220px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.profile-info {
+  flex: 1;
+  min-width: 220px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+}
+
+.item {
+  background: #fff2f8;
+  border-radius: 17px;
+  padding: 18px;
+}
+
+.item img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 13px;
+  margin-bottom: 10px;
+}
+
+.item h3 {
+  color: #c45e8d;
+  margin-bottom: 8px;
+}
+
+.tag {
+  display: inline-block;
+  background: #ffe0ed;
+  color: #b94f80;
+  padding: 6px 13px;
+  border-radius: 20px;
+  margin: 5px;
+}
+
+.music {
+  text-align: center;
+  background: #fff0f7;
+}
+
+.music a {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 13px 25px;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #f58db8, #e9a5d0);
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  box-shadow: 0 4px 12px #f4c4da;
+}
+
+.music a:hover {
+  transform: scale(1.04);
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #ffe4ef;
+  color: #a9577d;
+  margin-top: 30px;
+}
+
+@media(max-width: 600px) {
+  header h1 {
+    font-size: 29px;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 5px 8px;
+    font-size: 13px;
+  }
+
+  .profile {
+    justify-content: center;
+    text-align: center;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>🌷 Nguyễn Ngọc Anh 🌷</h1>
+  <p>My Personal Portfolio | Hành trình khám phá và phát triển bản thân</p>
+  <p>✨ Ước mơ hôm nay – Thành công ngày mai ✨</p>
+</header>
+
+<nav>
+  <a href="#about">Giới thiệu</a>
+  <a href="#study">Học tập</a>
+  <a href="#skills">Kỹ năng</a>
+  <a href="#dream">Ước mơ</a>
+  <a href="#contact">Liên hệ</a>
+</nav>
+
+<div class="container">
+
+<section id="about">
+  <h2>🌸 01. Giới thiệu bản thân</h2>
+
+  <div class="profile">
+    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=600"
+         alt="Ảnh minh họa chân dung">
+
+    <div class="profile-info">
+      <h3>Xin chào, mình là Ngọc Anh!</h3>
+      <p><b>Họ và tên:</b> Nguyễn Ngọc Anh</p>
+      <p><b>Ngày sinh:</b> 04/04/2009</p>
+      <p><b>Quê quán:</b> Khánh Hòa</p>
+      <p><b>Học vấn:</b> Học sinh lớp 12</p>
+      <p>
+        Mình là người luôn mong muốn học hỏi, khám phá những điều mới
+        và không ngừng hoàn thiện bản thân. Mình tin rằng mỗi trải nghiệm
+        đều giúp mình trưởng thành hơn.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="study">
+  <h2>📚 02. Học tập và sở thích</h2>
+
+  <div class="grid">
+    <div class="item">
+      <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?w=600"
+           alt="Sách và học tập">
+      <h3>Môn học yêu thích</h3>
+      <p>Ngữ văn, Tin học và Lịch sử.</p>
+      <p>Mình thích tìm hiểu kiến thức mới và vận dụng vào thực tế.</p>
+    </div>
+
+    <div class="item">
+      <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=600"
+           alt="Hoạt động trải nghiệm">
+      <h3>Sở thích cá nhân</h3>
+      <p>Nghe nhạc, đọc sách, khám phá công nghệ và lưu giữ những kỷ niệm đẹp.</p>
+    </div>
+
+    <div class="item">
+      <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=600"
+           alt="Không gian đọc sách">
+      <h3>Thói quen học tập</h3>
+      <p>Chủ động ôn tập, ghi chép kiến thức và cố gắng hoàn thành nhiệm vụ học tập.</p>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>💗 03. Điểm mạnh và kỹ năng</h2>
+
+  <div class="grid">
+    <div class="item">
+      <h3>🌷 Điểm mạnh</h3>
+      <p>• Có tinh thần trách nhiệm.</p>
+      <p>• Ham học hỏi, biết lắng nghe.</p>
+      <p>• Có ý thức hoàn thành công việc.</p>
+    </div>
+
+    <div class="item">
+      <h3>🌱 Điểm cần cải thiện</h3>
+      <p>• Cần tự tin hơn khi giao tiếp.</p>
+      <p>• Rèn luyện khả năng quản lý thời gian.</p>
+      <p>• Cần kiên trì hơn với mục tiêu.</p>
+    </div>
+
+    <div class="item">
+      <h3>✨ Kỹ năng</h3>
+      <p>• Làm việc nhóm.</p>
+      <p>• Tìm kiếm và tổng hợp thông tin.</p>
+      <p>• Sử dụng công nghệ và thiết kế website cơ bản.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>🏆 04. Hoạt động và trải nghiệm</h2>
+  <div class="grid">
+    <div class="item">
+      <h3>📖 Học tập</h3>
+      <p>Tham gia các hoạt động học tập và hoàn thành nhiệm vụ được giao.</p>
+    </div>
+
+    <div class="item">
+      <h3>🤝 Làm việc nhóm</h3>
+      <p>Trao đổi ý tưởng, phối hợp cùng bạn bè trong các bài tập và dự án.</p>
+    </div>
+
+    <div class="item">
+      <h3>💻 Dự án cá nhân</h3>
+      <p>Xây dựng website portfolio bằng HTML, CSS và JavaScript để giới thiệu bản thân.</p>
+    </div>
+  </div>
+</section>
+
+<section id="dream">
+  <h2>🌈 05. Ước mơ và định hướng tương lai</h2>
+
+  <div class="profile">
+    <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=600"
+         alt="Không gian làm việc">
+
+    <div class="profile-info">
+      <h3>🎓 Mục tiêu của mình</h3>
+      <p>
+        Mình mong muốn được học tập trong môi trường đại học phù hợp,
+        tiếp tục phát triển kiến thức và kỹ năng.
+      </p>
+      <p>
+        Mình quan tâm đến lĩnh vực Tài chính – Ngân hàng và mong muốn
+        tìm hiểu sâu hơn về lĩnh vực này trong tương lai.
+      </p>
+      <p>
+        Mục tiêu trước mắt là hoàn thành tốt chương trình lớp 12,
+        cố gắng đạt kết quả tốt trong kỳ thi và trúng tuyển vào
+        ngành học mà mình yêu thích.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="music">
+  <h2>🎵 Góc âm nhạc của Ngọc Anh</h2>
+  <p>Một bài hát mình muốn chia sẻ với mọi người.</p>
+  <h3>Không cần thêm một ai nữa – Mr. Siro</h3>
+
+  <a href="https://MrSiro.bfan.link/khong-can-them-mot-ai-nua"
+     target="_blank" rel="noopener noreferrer">
+     🎧 Nghe bài hát tại đây
+  </a>
+
+  <p style="font-size:13px; margin-top:12px;">
+    Nhấn vào nút để mở trang nghe nhạc.
+  </p>
+</section>
+
+<section id="contact">
+  <h2>📩 06. Thông tin liên hệ</h2>
+  <p><b>Họ tên:</b> Nguyễn Ngọc Anh</p>
+  <p><b>Email:</b> ngocanh40n@gmail.com</p>
+  <p><b>Địa điểm:</b> Khánh Hòa, Việt Nam</p>
+  <p>
+    Cảm ơn mọi người đã ghé thăm portfolio của mình!
+    Hy vọng chúng ta sẽ có cơ hội kết nối và cùng nhau phát triển.
+  </p>
+</section>
+
+</div>
+
+<footer>
+  <p>🌸 Designed with love by Nguyễn Ngọc Anh 🌸</p>
+  <p>© 2026 My Personal Portfolio</p>
+</footer>
+
+</body>
+</html>
